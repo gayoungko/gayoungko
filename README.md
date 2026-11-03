@@ -14,6 +14,8 @@ I like turning data into decisions: finding what the numbers say, explaining it 
 | --- | --- | --- |
 | [Fruit Image Classification](https://github.com/gayoungko/Fruit-Image-Classification-with-Deep-Learning) | 98.9% on a benchmark, 25% on photos we took in grocery stores: a hands-on look at how models break on real-world data | Python · TensorFlow · MobileNetV2 |
 | [Azure Data Pipeline](https://github.com/gayoungko/ds310-team20) | End-to-end cloud pipeline from SQL and Cosmos DB to a star schema in Synapse and Power BI (team project) | Azure Data Factory · Synapse · Power BI |
+| [BU Campus Emergency App](https://github.com/gayoungko/bu-campus-emergency-app_figma) | Capstone with BU Spark!: interviews, personas and journey maps turned BU's emergency protocols into step-by-step mobile workflows (team project) | Figma · FigJam · UX research |
+| [Spendly](https://github.com/gayoungko/budget_app_figma) | Budgeting app for Gen Z, from research and storyboards to a prototype refined through usability testing with 3 participants | Figma · Usability testing |
 
 #### Tools
 
